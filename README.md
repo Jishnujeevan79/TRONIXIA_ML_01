@@ -143,16 +143,6 @@ titanic-survival-prediction/
 
 ---
 
-## 📸 Visualizations
-
-### Survival Rate by Gender
-![Gender Survival](results/visualizations/gender_survival.png)
-
-### Age Distribution
-![Age Distribution](results/visualizations/age_distribution.png)
-
-### Correlation Heatmap
-![Correlation](results/visualizations/correlation_heatmap.png)
 
 ---
 
