@@ -177,7 +177,7 @@ titanic-survival-prediction/
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@Jishnujeevan79](https://github.com/@Jishnujeevan79)
+- GitHub: [@Jishnujeevan79](https://github.com/@Jishnujeevan)
 - LinkedIn: [Your Profile](www.linkedin.com/in/jishnu--tippineni-)
 - Email: jishnujeevantippineni@gmail.com
 ---
